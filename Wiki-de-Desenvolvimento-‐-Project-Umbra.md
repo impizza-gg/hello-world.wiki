@@ -1,6 +1,8 @@
 _Local provisório antes da criação do repositório oficial._
 _Acho que ficou meio fraco em Markdown mas não conheço as outras opções._
 
+[https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
+
 # Índice
 
 ***
