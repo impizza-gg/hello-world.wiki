@@ -1,23 +1,27 @@
 _Local provisório antes da criação do repositório oficial._
 
 # Índice
-* Programação
+
+***
+
+1. Programação
 Linguagem de Programação (gd script)
 Lingua (inglês)
 Editor (?) (godot ou vscode)
 Tabs 
-Tipagem (var x: int = 10) sim
+Tipagem
 Nomes de váriaveis
 Nomes de classes
 Nomes de funções
 
-* Organização de Pastas
+2. Organização de Pastas
 
-* Nomeação de Arquivos
+3. Nomeação de Arquivos
+
 Nomes de arquivos de cena
 Nomes de arquivos de script
 Nomes de Assets
 
-* Modelagem 3D
+4. Modelagem 3D
 
    
